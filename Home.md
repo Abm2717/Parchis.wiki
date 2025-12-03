@@ -9,8 +9,8 @@
 |-----------------|--------------|-------------------|
 | Abraham Valenzuela Grajeda | 251914 | Arquitecto de Software / Desarrollador Principal |
 | Luis Orlando Camacho Chaires | 252141 | Desarrollador Backend Enfocado en Controlador |
-| José Carlos Castro Palomares | [ID] | Desarrollador Frontend |
-| Miguel Obed Navarro Mora | Id | Desarrollador Backend Enfocado en Modelo |
+| José Carlos Castro Palomares | 252184 | Desarrollador Frontend |
+| Miguel Obed Navarro Mora | 252859 | Desarrollador Backend Enfocado en Modelo |
 
 ##  Repositorio del Proyecto
  **Código fuente**: https://github.com/Abm2717/Parchis
