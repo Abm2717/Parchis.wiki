@@ -2,11 +2,13 @@
 
 ## Diagrama de Componentes
 ![Diagrama de Componetes](https://github.com/user-attachments/assets/9eff55e0-b196-4e4e-a8db-7389554bfb38)
-Descripcion
+
+El diagrama de componentes representa la arquitectura modular del sistema Parchís Royale organizada en capas. La Capa de Presentación contiene la InterfazGrafica que interactúa directamente con el usuario. La Capa de Control Cliente incluye el ClienteControlador (orquestador principal), ReglasValidador (validación local) y ClientePeer (gestión P2P). La Capa de Control del servidor comprende ServidorCentral, ClienteHandler y Dispatcher que enruta mensajes a los ControladoresJuego específicos. La Capa de Servicios agrupa GestorMotores, SalaServicio y PersistenciaServicio para gestión de datos. La Capa Modelo-Lógica contiene MotorJuego (núcleo de reglas) y Componentes de Partida (entidades del dominio). Finalmente, la Capa de Red incluye Socket (TCP/IP), Red P2P y JSON para serialización. Las relaciones muestran dependencias entre capas (líneas punteadas) y el flujo de comunicación desde la interfaz hasta la lógica de negocio, evidenciando una arquitectura en capas bien estructurada que separa responsabilidades y facilita el mantenimiento.
 
 ## Diagrama de Despliegue
 ![Diagrama de Despligue](https://github.com/user-attachments/assets/2f562f84-d02e-4a77-9ef7-4172b056e843)
-Descripcion
+
+El diagrama de despliegue ilustra la infraestructura física y de red del sistema. Muestra múltiples nodos Cliente (1, 2, ..., n) ejecutando el artefacto Parchis.jar en sus computadoras, cada uno con conexión TCP/IP Socket y un puerto P2P (+6000). El Servidor Central ejecuta Servidor.Central en puerto configurable (5000-65535) y coordina todas las partidas. La comunicación sigue dos caminos: (1) Cliente-Servidor: mensajes JSON vía TCP/IP para validación autoritativa, donde el servidor escucha en puerto y responde mediante broadcast; (2) Red P2P: comunicación directa entre clientes con latencia de ~10ms para sincronización de movimientos en tiempo real. La red Internet/LAN utiliza protocolo TCP/IP con formato JSON para transporte de mensajes. Esta arquitectura híbrida permite combinar la autoridad centralizada del servidor (integridad del juego) con la baja latencia de P2P (experiencia fluida), donde los clientes se sincronizan directamente entre sí mientras el servidor mantiene el estado oficial del juego.
 
 ## Descripción del Estilo Arquitectónico
 
