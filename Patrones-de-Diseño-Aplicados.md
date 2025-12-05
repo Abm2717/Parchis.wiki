@@ -91,6 +91,8 @@ Podemos probar la lógica del juego (Modelo) sin necesidad de tener una interfaz
 ## b. Patrón Dispatcher
 
 ### i. Diagrama de secuencia o flujo (opcional)
+![CU_EjercerTurno_FB](https://github.com/user-attachments/assets/5660c589-787b-4dde-b924-8b410da593a9)
+
 
 ### ii. Descripción del componente Dispatcher
 
