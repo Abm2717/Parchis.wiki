@@ -3,6 +3,8 @@
 ## a. Patrón MVC
 
 ### i. Diagrama UML simple (clases: Modelo, Vista, Controlador)
+![Diagrama MVC](https://github.com/user-attachments/assets/6ce9f919-9741-44ee-b581-27a801c4e716)
+
 
 ### ii. ¿Qué clase(s) pertenecen al Modelo?
 
