@@ -4,7 +4,7 @@
 
 ### i. Diagrama UML simple (clases: Modelo, Vista, Controlador)
 ![Diagrama MVC](https://github.com/user-attachments/assets/6ce9f919-9741-44ee-b581-27a801c4e716)
-
+Aquí se presenta un diagrama del modelo MVC, en este se aprecia principalmente las clases contenidas y como estas están divididas en lo que es el Modelo, la Vista y el Controlador. Esto ayuda a poder llevar un mejor control, poder editar o corregir el proyecto de manera mas sencilla y rápida.
 
 ### ii. ¿Qué clase(s) pertenecen al Modelo?
 
@@ -92,6 +92,7 @@ Podemos probar la lógica del juego (Modelo) sin necesidad de tener una interfaz
 
 ### i. Diagrama de secuencia o flujo (opcional)
 ![CU_EjercerTurno_FB](https://github.com/user-attachments/assets/5660c589-787b-4dde-b924-8b410da593a9)
+El diagrama modela la interacción entre objetos durante un turno de juego en Parchís Royale, desde que el jugador tira los dados hasta la ejecución del movimiento. En el se puede ver como inicia la ejecución desde el usuario en la capa de presentación o interfaz, pasando por la capa de control hasta llegar a la capa de lógica de negocios en el modelo. En este se hacen diversas validaciones para comprobar si se puede sacar ficha, o si no hay barreras que interrumpan el movimiento de la ficha. Con este podemos entender mejor el proceso de ejecución entre el Dispatcher y el MVC.
 
 
 ### ii. Descripción del componente Dispatcher
