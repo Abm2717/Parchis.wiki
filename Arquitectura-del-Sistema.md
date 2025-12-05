@@ -1,10 +1,12 @@
 # Arquitectura del Sistema
 
 ## Diagrama de Componentes
-Aquí ira el diagrama de componentes
+![Diagrama de Componetes](https://github.com/user-attachments/assets/9eff55e0-b196-4e4e-a8db-7389554bfb38)
+Descripcion
 
 ## Diagrama de Despliegue
-Aquí ira el diagrama de despliegue
+![Diagrama de Despligue](https://github.com/user-attachments/assets/2f562f84-d02e-4a77-9ef7-4172b056e843)
+Descripcion
 
 ## Descripción del Estilo Arquitectónico
 
@@ -43,7 +45,6 @@ Este estilo arquitectónico fue elegido para el juego de Parchís porque:
 | **Modelo de Tablero** | Gestiona casillas, tipos y colores del tablero | `Tablero.java`, `Casilla.java`, `TipoCasilla.java`, `ColorCasilla.java` |
 | **Modelo de Jugadores** | Representa jugadores y sus fichas | `Jugador.java`, `ColorJugador.java` |
 | **Modelo de Fichas** | Representa fichas del juego y sus estados | `Ficha.java`, `EstadoFicha.java` |
-| **Sincronizador** | Reconcilia estado local con servidor, maneja cache | `SincronizadorEstado.java`, `CachePartida.java`, `EstadoLocal.java` |
 | **Capa de Vista** | Interfaz gráfica Swing con 9 vistas interactivas | `VistaInicio.java`, `VistaCrearPartida.java`, `VistaSeleccionAvatar.java`, `VistaSalaEspera.java`, `VistaTablero.java`, y 4 vistas más |
 
 ---
