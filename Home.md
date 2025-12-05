@@ -1,6 +1,6 @@
 # Parchís Multijugador P2P
 
-##  **Curso**: Arquitectura de Software
+##  **Materia**: Arquitectura de Software
 
 
 ## Integrantes del Equipo
